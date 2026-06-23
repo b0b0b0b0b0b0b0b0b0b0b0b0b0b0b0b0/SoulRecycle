@@ -1,0 +1,100 @@
+_meta:
+  version: 6
+
+prefix: "&#4A3060[&#B865FFSoulRecycle&#4A3060] &r"
+
+no-permission: "{prefix}&#FF5555Недостаточно прав."
+player-only: "{prefix}&#FF5555Команда только для игроков."
+reload-success: "{prefix}&#55FF55Конфигурация перезагружена."
+
+recycle-success: "{prefix}&#55FF55Предмет переработан."
+recycle-success-paid: "{prefix}&#55FF55Предмет переработан. &#777777Списано: &#FFFFFF{cost}"
+recycle-failed: "{prefix}&#FF5555Не удалось переработать предмет."
+recycle-failed-break: "{prefix}&#FF5555Предмет сломался при разборе — ничего не вернулось."
+recycle-failed-break-stack: "{prefix}&#FF5555Сломалось &#FFFFFF{broken} &#FF5555из &#FFFFFF{total} &#FF5555— ресурсов нет."
+recycle-scavenge-empty: "{prefix}&#FFAA00Не удалось извлечь ресурсы — предмет возвращён, комиссия не списана."
+recycle-scavenge-empty-stack: "{prefix}&#FFAA00Не удалось извлечь ресурсы из стака — &#FFFFFF{total} &#FFAA00шт. возвращены, комиссия не списана."
+recycle-success-partial-break: "{prefix}&#55FF55Переработано &#FFFFFF{processed} &#55FF55из &#FFFFFF{total}&#55FF55. &#FFAA00Сломалось: &#FFFFFF{broken}"
+recycle-success-partial-break-paid: "{prefix}&#55FF55Переработано &#FFFFFF{processed} &#55FF55из &#FFFFFF{total}&#55FF55. &#FFAA00Сломалось: &#FFFFFF{broken} &#777777· списано &#FFFFFF{cost}"
+recycle-denied-blacklisted: "{prefix}&#FF5555Этот предмет в чёрном списке и не перерабатывается."
+recycle-denied-enchanted: "{prefix}&#FF5555Зачарованные предметы нельзя переработать."
+recycle-denied-named: "{prefix}&#FF5555Переименованные предметы нельзя переработать."
+recycle-denied-damaged: "{prefix}&#FF5555Повреждённый предмет нельзя переработать."
+recycle-denied-unknown: "{prefix}&#FF5555Этот предмет нельзя переработать."
+recycle-no-money: "{prefix}&#FF5555Недостаточно средств. Нужно: &#FFFFFF{cost}"
+recycle-inventory-full: "{prefix}&#FF5555Нет места в инвентаре — предметы выброшены у ног."
+recycle-cooldown: "{prefix}&#FF5555Подождите &#FFFFFF{seconds} &#FF5555сек. перед следующей переработкой."
+recycle-world-blocked: "{prefix}&#FF5555Переработка недоступна в этом мире."
+not-ready: "{prefix}&#FF5555Плагин ещё загружается."
+
+admin.list-header: "{prefix}&#E0B0FFПравила &#444444{page}&#777777/&#444444{pages}"
+admin.list-entry: "{prefix}&#B865FF{id} &#777777→ &#FFFFFF{material}"
+admin.list-empty: "{prefix}&#FF5555Нет правил разбора."
+admin.test-unknown-material: "{prefix}&#FF5555Материал не найден: &#FFFFFF{material}"
+admin.test-denied: "{prefix}&#FF5555Нельзя переработать: &#FFFFFF{material}"
+admin.test-result: "{prefix}&#55FF55{material} &#777777→ &#FFFFFF{outputs} &#777777(шанс &#444444{chance}%&#777777)"
+
+gui.main.title: "&#4A3060&l✦ &#B865FF&lПереработка &#4A3060&l✦"
+
+gui.input.name: "&#E0B0FF&l← Сюда предмет"
+gui.input.lore:
+  - "&#9B7EDE▸ &#D4A5FFПоложите в центр"
+  - "&#9B7EDE▸ &#D4A5FFКлик или Shift из инвентаря"
+  - "&#777777После кладки откроется превью"
+
+gui.preview.name: "&#4A3060◆ &#D4A5FF&lПредпросмотр"
+gui.preview.lore-item:
+  - ""
+  - "{name}"
+  - "&#777777   &#4A3060⌁ {id}"
+  - ""
+gui.preview.lore-item-stack:
+  - "&#777777   &#D4A5FF×&#FFFFFF{amount}"
+  - ""
+gui.preview.lore-empty:
+  - "&#777777Пусто"
+gui.preview.lore-denied:
+  - "&#FF5555✕ &#FF8888Нельзя переработать"
+gui.preview.lore-output:
+  - "&#9B7EDE▸ &#D4A5FFВыход: &#444444×{amount}"
+gui.preview.lore-output-expected:
+  - "&#9B7EDE▸ &#D4A5FFВыход: &#444444≈{amount} &#777777(до &#444444{max}&#777777)"
+gui.preview.lore-stack:
+  - "&#777777Стак &#444444{stack} &#777777· крафтов &#444444{batches}"
+gui.preview.lore-more:
+  - "&#9B7EDE▸ &#D4A5FFЕщё &#444444+{count} &#D4A5FFресурсов"
+gui.preview.lore-cost:
+  - "&#9B7EDE▸ &#D4A5FFСтоимость: &#444444{cost}"
+gui.preview.lore-chance:
+  - "&#9B7EDE▸ &#D4A5FFШанс успеха: &#444444{chance}%"
+gui.preview.lore-warning-enchant:
+  - "&#FFAA00⚠ &#E0B0FFЗачарования будут потеряны"
+gui.preview.lore-warning-damaged:
+  - "&#FFAA00⚠ &#E0B0FFПрочность &#444444{percent}%&#E0B0FF — ресурсы уменьшены"
+gui.preview.lore-scavenge-break:
+  - "&#FFAA00⚠ &#E0B0FFШанс поломки: &#444444{chance}%"
+gui.preview.lore-scavenge-materials:
+  - "&#FFAA00⚠ &#E0B0FFШанс &#444444{chance}% &#E0B0FFна крафт ×&#444444{batches} &#777777(ингр. &#444444{eligible}&#777777/&#444444{total}&#777777)"
+gui.preview.lore-scavenge-enchants:
+  - "&#FFAA00⚠ &#E0B0FFЧары → книги (&#444444{count}&#E0B0FF, с шансом)"
+
+gui.confirm.name: "&#55FF55&l✔ &#E0B0FFПодтвердить"
+gui.confirm.lore:
+  - "&#9B7EDE▸ &#55FF55Нажмите, чтобы переработать"
+
+gui.help.name: "&#B865FF&l✦ Как пользоваться ✦"
+gui.help.lore:
+  - ""
+  - "&#9B7EDE① &#D4A5FFПоложите предмет"
+  - "&#777777   в &#E0B0FFворонку по центру"
+  - ""
+  - "&#9B7EDE② &#E0B0FFПоявится превью"
+  - "&#777777   предмет сдвинется влево,"
+  - "&#777777   ресурсы — в слотах вокруг"
+  - ""
+  - "&#9B7EDE③ &#55FF55Лаймовый краситель"
+  - "&#777777   — подтвердить разбор"
+  - ""
+  - "&#9B7EDE④ &#FF8888ESC &#777777— закрыть"
+  - "&#777777   предмет вернётся в инвентарь"
+  - ""

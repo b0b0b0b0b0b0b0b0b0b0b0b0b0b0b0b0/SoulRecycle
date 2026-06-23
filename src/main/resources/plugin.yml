@@ -1,0 +1,26 @@
+name: SoulRecycle
+version: '${version}'
+main: bm.b0b0b0.SoulRecycle.SoulRecycle
+api-version: '1.21'
+authors: [ b0b0b0 ]
+softdepend:
+  - Vault
+libraries:
+  - net.elytrium:serializer:1.1.1
+commands:
+  recycle:
+    description: Open SoulRecycle GUI
+    usage: /recycle [gui|reload|list|test]
+  recycler:
+    description: Open SoulRecycle GUI
+    usage: /recycler [gui|reload|list|test]
+  soulrecycle:
+    description: Open SoulRecycle GUI
+    usage: /soulrecycle [gui|reload|list|test]
+permissions:
+  soulrecycle.use:
+    description: Open recycle GUI and recycle items
+    default: op
+  soulrecycle.bypass:
+    description: Bypass Vault recycle cost
+    default: false
